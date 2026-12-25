@@ -1,6 +1,6 @@
 # Rotating black holes in quadratic gravity: the first order in the rotation, and holes that are not Kerr
 
-**Arhan Canli** (Quantavane). Preprint, version 1.0, 25 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 1.1, 25 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 ## What was known
 - H. Lü, A. Perkins, C. N. Pope and K. S. Stelle ([arXiv:1502.01028](https://arxiv.org/abs/1502.01028)) found a second family of static black holes of quadratic gravity, besides Schwarzschild. K. Goldstein and V. Jejjala ([arXiv:2609.21797](https://arxiv.org/abs/2609.21797)) gave a computer-assisted proof of existence near m r_h = 1.
@@ -30,6 +30,9 @@ The proofs are by hand. They use the uniqueness of the static second black hole 
 - How fast the rotation may be.
 - Uniqueness: rotating black holes far from the static ones, or without the reflection symmetry at the equator, are not excluded.
 - Stability of any rotating black hole, and the first law for these families.
+
+## Changes
+Version 1.1 (25 December 2026): Version 1.0 contained a wrong bound in Section 5.1; the weaker bound is enough; no theorem changes. A gap of the same kind in the proof of Lemma 4(c), used for part (e) of Theorem 3 in the paper, is closed too.
 
 ## Programs
 See [`programs/README.md`](programs/README.md); `./run_and_check.sh` runs both. They give the numbers in the paper, with floating-point numbers and without error bounds. No proof uses them.
